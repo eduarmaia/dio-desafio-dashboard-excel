@@ -1,0 +1,22 @@
+
+# 📦 Projeto Curso DIO - Klabin
+
+Criando um Dashboard de Vendas do Xbox com Excel
+
+---
+
+## 🎯 Objetivo
+
+- Criar um **dashboard de vendas**, com foco na **organização** e **visualização de dados**. 
+- Transformar **dados brutos** em **informações visuais claras e úteis**, permitindo uma análise eficaz do desempenho de vendas e a tomada de decisões baseadas em dados.
+
+---
+
+## 🛠️ Orientações para Entrega
+
+Organizar o repositório do GitHub com:
+1. README.md explicando o projeto, os dados utilizados e instruções para reprodução;
+2. O arquivo Excel (.xlsx) com o dashboard concluído.
+
+Compartilhar o link do repositório GitHub como entrega do desafio.
+
